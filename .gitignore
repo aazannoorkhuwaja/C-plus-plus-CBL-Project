@@ -1,0 +1,10 @@
+# Compiled output
+*.exe
+*.o
+*.obj
+*.out
+build/
+
+# Editor
+.vscode/
+.idea/
